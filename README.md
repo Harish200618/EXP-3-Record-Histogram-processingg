@@ -70,10 +70,9 @@ Display original color image, histogram, enhanced image, and enhanced histogram 
 ## Program
 
 ### Developed By:
-**Name:** ____________________________  
+**Name:** HARISH S 
 
-### Register No:
-____________________________  
+### Register No: 212224240052
 
 ---
 
